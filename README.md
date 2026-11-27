@@ -1,4 +1,4 @@
-# Website Intelligence — Antigravity Skills Package
+# Website Dashboard Intelligence — Skills Package
 
 A modular workflow for analyzing **public websites** and building an original, fully dynamic website with a centrally managed admin dashboard.
 
